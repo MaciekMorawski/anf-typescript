@@ -1,0 +1,8 @@
+{
+  "name": "architektura-na-froncie",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install": "npm install --prefix=api && npm install --prefix=webapp"
+  }
+}
