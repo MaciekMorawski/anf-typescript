@@ -52,7 +52,7 @@ declare let intersectionObject: DriverDeveloperIntersection
 
 // (A ^ B) v C == to samo
 
-// (A v B) ^ C == A ^ C v A ^ B // rozdzielność
+// (A v B) ^ C == A ^ C v B ^ C // rozdzielność
 
 type Employee = Developer | TaxiDriver
 type FlyingEmployee = Employee & { fly(): void }
