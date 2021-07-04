@@ -9,3 +9,4 @@
   - **NOWE MODUŁY**. W momencie publikacji każdego nowego modułu szkolenia, dostępne są nie tylko lekcje video, slajdy itp - ale również nowe commity w repo na gałęzi `main`. Najpierw standardowo `git pull` - ale potem trzeba zainstalować nowe zależności (`npm install`). **Kolejne moduły dodawać będą nowe zależności**.
   - **LOKALNE MODYFIKACJE**. Zachęcamy do lokalnego “znęcania się” nad kodem, ale **zalecamy umieszczać swoje zmiany na osobnych gałęziach** - aby zminimalizować ryzyko konfliktów pomiędzy swoimi zmianami, a kodem kolejnych modułów. Sporadycznie - ale jednak - kod nowego modułu będzie modyfikował pliki już istniejące.
   - **NODE/NPM**. Wspieramy node v14+ oraz npm v7+.
+  - unikaj spacji w nazwach folderów (np. tam, gdzie klonujesz repo) 🤓
