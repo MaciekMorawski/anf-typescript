@@ -44,7 +44,7 @@ describe('getTotalSalary', () => {
     }, {
       salary: 200
     }]
-    
+
     const result = getTotalSalary(mockEmployees);
     expect(result).toEqual(300);
   });
@@ -57,7 +57,7 @@ describe('getTotalSalary', () => {
     }, {
       salary: 200
     }] as Employee[]
-    
+
     const result = getTotalSalary(mockEmployees);
     // const result = getTotalSalary(mockEmployees.filter(e => e.nationality == 'PL'));
     expect(result).toEqual(300);
@@ -71,7 +71,7 @@ describe('getTotalSalary', () => {
         if (!(prop in obj)) {
           throw new Error(`Trying to access non-existent property "${String(prop)}" on object ${JSON.stringify(obj)}`)
         }
-    
+
         return obj[prop];
       }
     })
@@ -87,7 +87,7 @@ describe('getTotalSalary', () => {
     }, {
       salary: 200
     }].map(obj => asProxy<Employee>(obj))
-    
+
     const result = getTotalSalary(mockEmployees);
     expect(result).toEqual(300);
   });
@@ -100,7 +100,7 @@ describe('getTotalSalary', () => {
     }, {
       salary: 200
     }].map(obj => asProxy<Employee>(obj))
-    
+
     const result = getTotalSalary(mockEmployees.filter(e => e.nationality == 'PL'));
     expect(result).toEqual(300);
   });

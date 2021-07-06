@@ -15,3 +15,5 @@ test('promise should resolve after time passed', async () => {
   jest.runAllTimers()
   await delay2
 })
+
+export {};

@@ -28,7 +28,6 @@
   "exclude": [
     "node_modules",
     "src/lessons/m1",
-    "src/lessons/m2/setup",
-    "src/lessons/m2/tests"
+    "src/lessons/m2/setup"
   ]
 }
