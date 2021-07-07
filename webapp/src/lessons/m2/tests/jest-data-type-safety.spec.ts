@@ -72,7 +72,9 @@ describe('getTotalSalary', () => {
           throw new Error(`Trying to access non-existent property "${String(prop)}" on object ${JSON.stringify(obj)}`)
         }
 
-        return obj[prop];
+        // IF powyżej nie gwarantuje jako type guard, że `prop` istnieje w `obj`, stąd type assertion
+        return (obj as any)[prop];
+        // return obj[prop as keyof TActual];
       }
     })
     return proxy as TAsserted
