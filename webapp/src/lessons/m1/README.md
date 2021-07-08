@@ -26,6 +26,8 @@ W tym module uczymy się o bezpieczeństwie typów i o kompilatorze TypeScripta.
   - `types-are-sets.2.objects.ts`
   - `unions.1.ts`
   - `unions.2.exhaustiveness.ts`
+  - `unions.3.exhaustiveness.HOMEWORK.ts`
+  - `unions.4.functions-and-intersections.HOMEWORK.ts`
   - `compatibility.0.top-bottom.ts`
   - `compatibility.1.any.ts`
   - `compatibility.2.function-object.ts`
@@ -42,6 +44,7 @@ W tym module uczymy się o bezpieczeństwie typów i o kompilatorze TypeScripta.
   - `types-mapped.ts`
   - `types-conditional.ts`
   - `types-conditional-mapped.ts`
+  - `union-to-intersection.HOMEWORK.ts`
 - Type-unsafe
   - `unsafe.0.array-access.ts`
   - `unsafe.1.index-signature.ts`
