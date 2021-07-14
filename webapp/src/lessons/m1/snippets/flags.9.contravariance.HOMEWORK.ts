@@ -2,7 +2,7 @@
 // poniżej są warianty, które powinniśmy wspierać:
 
 type Info = {
-  label: string
+  label: number
   value: number
   format: (value: number) => number
 } | {
