@@ -23,7 +23,7 @@
 ## Optymalizacje
 
 - folder: `lessons/m3/homework/optimize`
-- uruchomienie SB: `npm run storybook` z folderu `webapp`; w SB sekcja: M3 React / homework / optimize
+- uruchomienie SB: `npm run storybook` z folderu `webapp`; w SB sekcja: M3 React / Homework / Employee Plans
 - zadanie:
   - uruchom devtoolsy, przeklikaj funkcjonalność - a także przeczytaj kodzik
   - znajdź miejsca, w których obliczenia są wykonywane nadmiarowo i zastosuj optymalizacje 

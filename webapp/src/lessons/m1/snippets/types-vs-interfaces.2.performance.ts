@@ -16,7 +16,7 @@ interface WorkerInterface extends Person {
 type WorkerType = Person & {
   company: string
 }
-const w_i: WorkerInterface = {} // odwołuje się od razu do _Worker (ma jego skeszowaną zawartość)
+const w_i: WorkerInterface = {} // odwołuje się od razu do WorkerInterface (ma jego skeszowaną zawartość)
 // Type '{}' is missing the following properties from type 'WorkerInterface': company, name
 const w_t: WorkerType = {} // odwołuje się do elementów źródłowych tego typu (najpierw wspomina o Person), co wydłuża kompilację, bo trzeba najpierw sprawdzić wszystkie składowe
 // Type '{}' is not assignable to type 'WorkerType'.

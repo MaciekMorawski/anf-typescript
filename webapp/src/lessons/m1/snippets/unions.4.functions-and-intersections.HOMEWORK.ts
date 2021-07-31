@@ -80,7 +80,7 @@ processEmployeeU(drivingWebDeveloper) // 😅
 processEmployeeU = processWebDeveloper // ✅
 processEmployeeU = processTaxiDriver // ✅
 
-// a w przypadku unii? to co przypiszemy musiałoby być jednocześnie i jednym i drugim
+// a w przypadku przecięcia? to co przypiszemy musiałoby być jednocześnie i jednym i drugim
 processEmployeeI = processWebDeveloper // ❌
 processEmployeeI = processTaxiDriver // ❌
 // skoro ANI processWebDeveloper ANI processTaxiDriver nie jest kompatybilne z sygnaturą processEmployeeI, to jak taka funkcja mogłaby wyglądać?
