@@ -6,6 +6,8 @@ import { AppHeader } from 'ui/app/AppHeader';
 import { AppMain } from 'ui/app/AppMain';
 
 import { AccountHistory } from 'ui/transfers/AccountHistory';
+import { AuthorizeDevice } from 'ui/authorize-device/AuthorizeDevice';
+import { ChangeLimits } from 'ui/change-limits/ChangeLimits';
 import { EmployeePlans } from 'ui/employee-plans/EmployeePlans';
 import { ExamPage } from 'ui/tasks/ExamPage';
 import { Welcome } from 'ui/app/Welcome';
@@ -20,8 +22,8 @@ export const Main: React.FC = () => {
         <Route exact path="/employee-plans" component={EmployeePlans} />
         <Route exact path="/account-history" component={AccountHistory} />
         <Route exact path="/exam" component={ExamPage} />
-        <Route exact path="/authorize-device" component={() => <>Treść pojawi się w module Maszyny stanowe</>} />
-        <Route exact path="/change-limits" component={() => <>Treść pojawi się w module Maszyny stanowe</>} />
+        <Route exact path="/authorize-device" component={AuthorizeDevice} />
+        <Route exact path="/change-limits" component={ChangeLimits} />
         <Route exact path="/currency-exchange" component={() => <>Treść pojawi się w module Programowanie Reaktywne</>} />
       </AppMain>
       <AppFooter/>
