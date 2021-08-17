@@ -36,12 +36,12 @@ describe.skip('Tree Iterators', () => {
   }
 
   const getConcat = (result = '') => ({
-    concat: (item: string) => result += item,
+    concat: (item: string) => { result += item; },
     getResult: () => result,
   })
 
   const getPusher = (result = [] as string[]) => ({
-    push: (item: string) => result.push(item),
+    push: (item: string) => { result.push(item); },
     getResult: () => result,
   })
 
@@ -51,13 +51,13 @@ describe.skip('Tree Iterators', () => {
     // and execute the callback (2nd param) on each node, in appropriate order
 
     // define traverseDepth function here
-    
+
     it('performs depth-first traversal (concat)', () => {
       const { concat, getResult } = getConcat()
       traverseDepth(tree, concat);
       expect(getResult()).toEqual('ABEFGCMRNSD');
     })
-      
+
     it('performs depth-first traversal (push)', () => {
       const { push, getResult } = getPusher()
       traverseDepth(tree, push);
@@ -75,7 +75,7 @@ describe.skip('Tree Iterators', () => {
       expect(getResult()).toEqual('ABCDEFGMNRS');
     })
 
-    it('performs depth-first traversal (push)', () => {
+    it('performs breadth-first traversal (push)', () => {
       const { push, getResult } = getPusher()
       traverseBreadth(tree, push);
       expect(getResult()).toEqual(['A', 'B', 'C', 'D', 'E', 'F', 'G', 'M', 'N', 'R', 'S']);
