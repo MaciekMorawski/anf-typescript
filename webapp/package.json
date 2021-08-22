@@ -91,6 +91,7 @@
     "jest-styled-components": "^7.0.3",
     "madge": "^3.12.0",
     "msw": "^0.23.0",
+    "msw-storybook-addon": "^1.0.5",
     "prettier": "^2.2.1",
     "react-app-rewired": "^2.1.8",
     "webpack-bundle-analyzer": "^4.2.0"

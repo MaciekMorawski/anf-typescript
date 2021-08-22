@@ -4,11 +4,14 @@ import { Meta } from '@storybook/react/types-6-0';
 import { action } from '@storybook/addon-actions';
 
 import { ChangeLimitsProcess } from './ChangeLimitsProcess';
+import { tokenMockHandlers } from 'api/mock/token.mock';
+import { limitsMockHandlers } from 'api/mock/limit.mock';
 
 import { lessons } from 'stories';
 export default {
   title: lessons.m6.add('Change Limits').toString(),
   parameters: {
+    msw: [...tokenMockHandlers, ...limitsMockHandlers]
   },
   argTypes: {}
 } as Meta;
