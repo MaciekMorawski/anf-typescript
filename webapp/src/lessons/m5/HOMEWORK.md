@@ -46,9 +46,9 @@ wymagania:
 ### websocket
 
 - serwer websocket jest dostępny pod adresem http://localhost:3578
-- uruchamiamy go tą samą komendą, którą uruchamiamy API RESTowe - tyle że dodajemy flagę `--coll` z linii poleceń. Czyli w folderze `api` uruchamiamy `npm start -- --coll`. Po uruchomieniu powinniśmy widzieć w logu konsoli poniższą linijkę: `CONFIG > COLLABORATIVE Service turned ON (port: 3578)`
-- plik `src/lessons/m5/employee-plans/store/collaborative.ts` zawiera podstawowy kod łączący tworzący klienta websocketa, wysyłanie wiadomości oraz ich otrzymywanie
-- kod serwera websocketowego jest minimalistyczny, służy jedynie pracy domowej i w żadnym wypadku nie nadaje się do stosowania w aplikacji produkcyjnej :) dla zainteresowanych - patrz: `<REPO>/api/collaborative`
+- uruchamiamy go tą samą komendą, którą uruchamiamy API RESTowe - tyle, że dodajemy flagę `--coll` z linii poleceń. Czyli w folderze `api` uruchamiamy `npm start -- --coll`. Po uruchomieniu powinniśmy widzieć w logu konsoli poniższą linijkę: `CONFIG > COLLABORATIVE Service turned ON (port: 3578)`
+- plik `src/lessons/m5/employee-plans/store/collaborative.ts` zawiera podstawowy kod tworzący klienta websocketa, wysyłanie wiadomości oraz ich otrzymywanie
+- kod serwera websocketowego jest minimalistyczny, służy jedynie pracy domowej i w żadnym wypadku nie nadaje się do stosowania w aplikacji produkcyjnej :) dla zainteresowanych: `<REPO>/api/collaborative`
 - **protokół websocketowy**:
   - zdarzenie, które obsługuje serwer (oraz które powinien wysyłać i odbierać klient) to `action`. Czyli `socket.on('action', ...)`, `socket.emit('action', ...)` itp.
   - wysłanie zdarzenia do websocketa przez klienta A powoduje *broadcast* (`socket.broadcast.emit`), tj. przekazanie tego zdarzenia do **wszystkich innych** klientów websocketa (wwszyscy poza klientem A).

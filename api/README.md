@@ -87,4 +87,3 @@ if an invalid structure is sent, validation error will be thrown, like the follo
     "content": "Officiis saepe doloremque"
   })
 ```
-

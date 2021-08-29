@@ -10,7 +10,8 @@
     "check:circular-deps": "madge --warning --circular --extensions ts,tsx src",
     "dump:deps": "madge --json --include-npm src/index.tsx > --deps.json",
     "storybook": "start-storybook -p 6006 -s public",
-    "build-storybook": "build-storybook -s public"
+    "build-storybook": "build-storybook -s public",
+    "mobx-devtools": "mobx-devtools"
   },
   "dependencies": {
     "@reduxjs/toolkit": "^1.5.0",
@@ -48,6 +49,9 @@
     "flush-promises": "^1.0.2",
     "highlight.js": "^10.5.0",
     "immer": "^9.0.0",
+    "mobx": "^6.0.4",
+    "mobx-devtools": "^0.9.27",
+    "mobx-react-lite": "^3.1.6",
     "polished": "^4.1.0",
     "react": "^17.0.1",
     "react-dom": "^17.0.1",
@@ -61,6 +65,7 @@
     "redux-devtools-extension": "^2.13.8",
     "redux-mock-store": "^1.5.4",
     "redux-thunk": "^2.3.0",
+    "rxjs-spy": "^7.5.3",
     "simplemde": "^1.11.2",
     "socket.io-client": "^2.4.0",
     "styled-components": "^5.2.1",
