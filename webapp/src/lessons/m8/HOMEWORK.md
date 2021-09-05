@@ -22,6 +22,7 @@
   - serwer wysyła zdarzenie `update` - wysyłane wielokrotnie, pojedyncze zmiany kursów walut
     - obydwa zdarzenia wysyłane przez serwer zostały otypowane - typy znajdują się w pliku `webapp/src/ui/currency-exchange/currency.ts`
   - klient wysyła zdarzenie `request` - wysyłane 0 lub wiele razy; zmienia preferencje, o zmianie których walut klient chce być informowany, np: `socket.emit('request', { currencies: [ 'USD', 'EUR', 'GBP', 'CHF' ] })` oznacza subskrypcję zmian wszystkich 4 walut, zaś `socket.emit('request', { currencies: [ 'EUR' ] })` tylko zmian 'EUR'.
+- w zależności od narzędzia może być potrzebna zmiana protokołu na ws/wss dla `CURRENCY_SVC_URL` (w pliku `webapp/src/ui/currency-exchange/config.ts`)
 
 ## Proces biznesowy: Exam
 
