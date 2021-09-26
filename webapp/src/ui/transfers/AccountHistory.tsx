@@ -42,15 +42,6 @@ export const AccountHistory: React.FC = () => {
           2: 'Ostatnie 90 dni',
           3: 'Inna data',
         }} />
-        <DropdownField id="transaction_type" label="Typ transakcji" layoutDirection="vertical" items={{
-          0: 'Wszystkie transakcje',
-          1: 'Wszystkie uznania',
-          2: 'Wszystkie obciążenia',
-          3: 'Przelewy wychodzące',
-          4: 'Przelewy przychodzące',
-          5: 'Przelewy krajowe',
-          6: 'Przelewy zagraniczne',
-        }} />
         <TextField id="transaction_title" label="Opis transakcji" layoutDirection="vertical"  />
         <ButtonList>
           <Button variant="PRIMARY">Szukaj</Button>

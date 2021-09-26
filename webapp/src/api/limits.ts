@@ -10,7 +10,7 @@ export const changeLimitsVerificationMethodLabel: { [key in VerificationMethod] 
   "SCRATCH-CARD-CODE": "Karta zdrapka",
 }
 
-export type LimitsSettings = {
+export interface LimitsSettings {
   dailyLimit: Money
   availableDailyAmount: Money
   monthlyLimit: Money
@@ -28,7 +28,7 @@ type SendLimitsUpdatePayload =
   | Pick<LimitsSettings, "monthlyLimit">
   | Pick<LimitsSettings, "verificationMethod">
 
-type SendLimitsUpdateResponse = {
+export interface SendLimitsUpdateResponse {
   token: TokenInstruction
   settings: LimitsSettings
 }

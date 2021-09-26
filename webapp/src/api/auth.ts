@@ -20,8 +20,7 @@ export const login = async (request: LoginRequestDTO) => {
 }
 
 export const logout = async () => {
-  const response = await axios.post<void>(
+  await axios.post<void>(
     `${BASE_URL}/auth/logout`
   )
-  return response.data
 }
