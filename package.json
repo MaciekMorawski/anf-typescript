@@ -3,6 +3,6 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "install": "npm install --prefix=api && npm install --prefix=webapp"
+    "install": "cd api && npm install && cd ../webapp && npm install"
   }
 }

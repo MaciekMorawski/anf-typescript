@@ -2,6 +2,7 @@
   "name": "anf-webapp",
   "private": true,
   "scripts": {
+    "postinstall": "node .scripts/postinstall.js",
     "start": "react-app-rewired start",
     "build": "react-app-rewired build",
     "test": "react-app-rewired test",
